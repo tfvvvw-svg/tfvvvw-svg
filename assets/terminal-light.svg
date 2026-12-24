@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="248" viewBox="0 0 840 248" role="img" aria-label="Developer focus summary">
+  <rect x="0.5" y="0.5" width="839" height="247" rx="12" fill="#FFFFFF" stroke="#DCDCDC" stroke-width="1"/>
+  <!-- Window header -->
+  <line x1="0.5" y1="40" x2="839.5" y2="40" stroke="#EAEAEA" stroke-width="1"/>
+  <circle cx="22" cy="20" r="4.5" fill="#C6C6C6"/>
+  <circle cx="38" cy="20" r="4.5" fill="#C6C6C6"/>
+  <circle cx="54" cy="20" r="4.5" fill="#C6C6C6"/>
+  <text x="420" y="24" text-anchor="middle"
+    font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace"
+    font-size="11.5" letter-spacing="0.8" fill="#6E6E6E">tfvvvw — profile.sh</text>
+
+  <!-- Terminal lines -->
+  <g font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="14">
+    <!-- Line 1 -->
+    <g>
+      <text x="30" y="76" fill="#6E6E6E">$</text>
+      <text x="48" y="76" fill="#0A0A0A" font-weight="600">whoami</text>
+      <text x="30" y="100" fill="#525252">tfvvvw — Fullstack Developer</text>
+    </g>
+
+    <!-- Line 2 -->
+    <g>
+      <text x="30" y="138" fill="#6E6E6E">$</text>
+      <text x="48" y="138" fill="#0A0A0A" font-weight="600">focus</text>
+      <text x="30" y="162" fill="#525252">Web Applications, Backend APIs &amp; AI Integration</text>
+    </g>
+
+    <!-- Line 3 -->
+    <g>
+      <text x="30" y="200" fill="#6E6E6E">$</text>
+      <text x="48" y="200" fill="#0A0A0A" font-weight="600">status</text>
+      <text x="30" y="224" fill="#525252">Building new projects and improving existing work</text>
+      <rect x="448" y="211" width="8" height="15" rx="1" fill="#0A0A0A">
+        <animate attributeName="opacity" dur="1.05s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.5;0.51;1"/>
+      </rect>
+    </g>
+  </g>
+</svg>

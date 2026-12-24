@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="52" viewBox="0 0 780 52" role="img" aria-label="Fullstack Developer — Building Modern Web Applications — Exploring AI Integration">
+  <defs>
+    <clipPath id="typeClip-light-0">
+      <rect x="267.1" y="6" width="0" height="40">
+        <animate attributeName="width" dur="20.0s" repeatCount="indefinite"
+          keyTimes="0.0;0.0625;0.1425;0.1875;0.2;1.0" values="0;245.8;245.8;0;0;0" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <clipPath id="typeClip-light-1">
+      <rect x="185.1" y="6" width="0" height="40">
+        <animate attributeName="width" dur="20.0s" repeatCount="indefinite"
+          keyTimes="0.0;0.2;0.2625;0.3425;0.3875;0.4;1.0" values="0;0;409.8;409.8;0;0;0" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <clipPath id="typeClip-light-2">
+      <rect x="235.6" y="6" width="0" height="40">
+        <animate attributeName="width" dur="20.0s" repeatCount="indefinite"
+          keyTimes="0.0;0.4;0.4625;0.5425;0.5875;0.6;1.0" values="0;0;308.9;308.9;0;0;0" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <clipPath id="typeClip-light-3">
+      <rect x="229.2" y="6" width="0" height="40">
+        <animate attributeName="width" dur="20.0s" repeatCount="indefinite"
+          keyTimes="0.0;0.6;0.6625;0.7425;0.7875;0.8;1.0" values="0;0;321.5;321.5;0;0;0" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <clipPath id="typeClip-light-4">
+      <rect x="197.7" y="6" width="0" height="40">
+        <animate attributeName="width" dur="20.0s" repeatCount="indefinite"
+          keyTimes="0.0;0.8;0.8625;0.9425;0.9875;1.0" values="0;0;384.6;384.6;0;0" calcMode="linear"/>
+      </rect>
+    </clipPath>
+  </defs>
+  
+  <g opacity="0">
+    <animate attributeName="opacity" dur="20.0s" repeatCount="indefinite"
+      keyTimes="0.0;0.0625;0.1425;0.1875;0.2;1.0" values="1;1;1;1;0;0" calcMode="discrete"/>
+    <text x="390" y="33" text-anchor="middle" clip-path="url(#typeClip-light-0)"
+      font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace"
+      font-size="21" font-weight="500" letter-spacing="0" fill="#0A0A0A">Fullstack Developer</text>
+    <rect y="14" width="2" height="24" rx="1" fill="#0A0A0A" x="267.1">
+      <animate attributeName="x" dur="20.0s" repeatCount="indefinite"
+        keyTimes="0.0;0.0625;0.1425;0.1875;0.2;1.0" values="267.1;512.9000000000001;512.9000000000001;267.1;267.1;267.1" calcMode="linear"/>
+      <animate attributeName="opacity" dur="0.9s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.5;0.51;1"/>
+    </rect>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="20.0s" repeatCount="indefinite"
+      keyTimes="0.0;0.2;0.2625;0.3425;0.3875;0.4;1.0" values="0;1;1;1;1;0;0" calcMode="discrete"/>
+    <text x="390" y="33" text-anchor="middle" clip-path="url(#typeClip-light-1)"
+      font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace"
+      font-size="21" font-weight="500" letter-spacing="0" fill="#0A0A0A">Building Modern Web Applications</text>
+    <rect y="14" width="2" height="24" rx="1" fill="#0A0A0A" x="185.1">
+      <animate attributeName="x" dur="20.0s" repeatCount="indefinite"
+        keyTimes="0.0;0.2;0.2625;0.3425;0.3875;0.4;1.0" values="185.1;185.1;594.9;594.9;185.1;185.1;185.1" calcMode="linear"/>
+      <animate attributeName="opacity" dur="0.9s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.5;0.51;1"/>
+    </rect>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="20.0s" repeatCount="indefinite"
+      keyTimes="0.0;0.4;0.4625;0.5425;0.5875;0.6;1.0" values="0;1;1;1;1;0;0" calcMode="discrete"/>
+    <text x="390" y="33" text-anchor="middle" clip-path="url(#typeClip-light-2)"
+      font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace"
+      font-size="21" font-weight="500" letter-spacing="0" fill="#0A0A0A">Exploring AI Integration</text>
+    <rect y="14" width="2" height="24" rx="1" fill="#0A0A0A" x="235.6">
+      <animate attributeName="x" dur="20.0s" repeatCount="indefinite"
+        keyTimes="0.0;0.4;0.4625;0.5425;0.5875;0.6;1.0" values="235.6;235.6;544.5;544.5;235.6;235.6;235.6" calcMode="linear"/>
+      <animate attributeName="opacity" dur="0.9s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.5;0.51;1"/>
+    </rect>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="20.0s" repeatCount="indefinite"
+      keyTimes="0.0;0.6;0.6625;0.7425;0.7875;0.8;1.0" values="0;1;1;1;1;0;0" calcMode="discrete"/>
+    <text x="390" y="33" text-anchor="middle" clip-path="url(#typeClip-light-3)"
+      font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace"
+      font-size="21" font-weight="500" letter-spacing="0" fill="#0A0A0A">Creating Digital Products</text>
+    <rect y="14" width="2" height="24" rx="1" fill="#0A0A0A" x="229.2">
+      <animate attributeName="x" dur="20.0s" repeatCount="indefinite"
+        keyTimes="0.0;0.6;0.6625;0.7425;0.7875;0.8;1.0" values="229.2;229.2;550.7;550.7;229.2;229.2;229.2" calcMode="linear"/>
+      <animate attributeName="opacity" dur="0.9s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.5;0.51;1"/>
+    </rect>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="20.0s" repeatCount="indefinite"
+      keyTimes="0.0;0.8;0.8625;0.9425;0.9875;1.0" values="0;1;1;1;1;0" calcMode="discrete"/>
+    <text x="390" y="33" text-anchor="middle" clip-path="url(#typeClip-light-4)"
+      font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace"
+      font-size="21" font-weight="500" letter-spacing="0" fill="#0A0A0A">Working on Backend APIs &amp; Bots</text>
+    <rect y="14" width="2" height="24" rx="1" fill="#0A0A0A" x="197.7">
+      <animate attributeName="x" dur="20.0s" repeatCount="indefinite"
+        keyTimes="0.0;0.8;0.8625;0.9425;0.9875;1.0" values="197.7;197.7;582.3;582.3;197.7;197.7" calcMode="linear"/>
+      <animate attributeName="opacity" dur="0.9s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.5;0.51;1"/>
+    </rect>
+  </g>
+</svg>
